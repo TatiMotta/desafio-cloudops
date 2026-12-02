@@ -1,0 +1,32 @@
+# Arquivos compactados
+*.zip
+
+# Segredos e variáveis de ambiente
+.env
+.env.*
+!.env.example
+
+# Dependências Node.js
+node_modules/
+
+# Builds e artefatos
+dist/
+build/
+target/
+
+# Testes e cobertura
+coverage/
+.nyc_output/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Logs e arquivos temporários
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
